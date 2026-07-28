@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "92650703671",
+    "project_id": "flutter-melvyn",
+    "storage_bucket": "flutter-melvyn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92650703671:android:c3bb2fea9d07142759e8b2",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiwggjkWKoxrrjsLaT2ylPV-LFzsbOQKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92650703671:android:f1ac35eddc162a9b59e8b2",
+        "android_client_info": {
+          "package_name": "com.ipssi.eval_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiwggjkWKoxrrjsLaT2ylPV-LFzsbOQKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
